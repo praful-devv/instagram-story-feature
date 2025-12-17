@@ -7,28 +7,62 @@
 html, body {
   height: 100%;
   width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
   display: flex;
-  justify-content: center;
   align-items: center;
-  flex-direction: column;
-  gap: 2rem;
+  justify-content: center;
+  background-color: aqua;
 }
-
-h1 {
-  border: 2px solid #000;
-  padding: 0.5rem 1rem;
+main section {
+  width: 300px;
+  height: 400px;
+  background-color: #fff;
+  border-radius: 1rem;
+  position: relative;
 }
-
-button {
-  height: 35px;
-  width: 90px;
-  border: none;
-  border-radius: 2rem;
-  background-color: red;
+main section #full-screen {
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  display: none;
 }
-
-button:active {
-  background-color: black;
-  color: #fff;
-  scale: 0.9;
+main section #story {
+  height: 90px;
+  width: 100%;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  overflow: auto;
+  gap: 0.5rem;
+  border-radius: 1rem;
+  transition: all linear 3s;
+}
+main section #story .story {
+  background-color: transparent;
+  border: 2px solid red;
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  transition: all linear 3s;
+}
+main section #story .story img {
+  width: 100%;
+  aspect-ratio: 1/1;
+  border-radius: 50%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  transition: all linear 3s;
+}
+main section #story::-webkit-scrollbar {
+  display: none;
 }/*# sourceMappingURL=style.css.map */
